@@ -2,7 +2,7 @@
 using System.Runtime.CompilerServices;
 using System.Threading;
 
-namespace WpfApp8
+namespace WpfApp8.Models
 {
     public class Product : INotifyPropertyChanged
     {

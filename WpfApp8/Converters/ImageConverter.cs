@@ -4,7 +4,7 @@ using System.IO;
 using System.Windows.Data;
 using System.Windows.Media.Imaging;
 
-namespace WpfApp8
+namespace WpfApp8.Converters
 {
     public class ImageConverter : IValueConverter
     {
